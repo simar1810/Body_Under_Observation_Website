@@ -1,10 +1,12 @@
 {
   "applinks": {
-    "apps": [],
     "details": [
       {
         "appIDs": ["YB5RW5JH8M.com.wellnessz.buo"],
-        "paths": ["/app/*"]
+        "components": [
+          { "/": "/app" },
+          { "/": "/app/*" }
+        ]
       }
     ]
   },
